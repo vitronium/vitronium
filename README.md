@@ -1,5 +1,11 @@
 # 💫 About Me:
-Hello! I am vitronium, a 16 year old programmer, I am currently doing projects on Python, C++, LUA and Javascript, alongside these I work on decompiling scripts, reassembling scripts and ethical hacking. I'm looking to collaborate with like-minded people towards ethical hacking causes, preferably vulnerability finding, if you have any questions feel free to personally message me at any of my designated platforms! :)
+I’m a 16-year-old developer with a passion for exploring the unconventional side of technology. I work across multiple programming languages and disciplines, constantly experimenting with projects that go beyond the usual scope of development.
+
+My interests include ethical hacking, reverse engineering, script decompilation and reconstruction, hardware experimentation, and pushing the boundaries of what everyday technology can do.
+
+Beyond programming, I’m multilingual: fluent in Romanian, English, Turkish, and Macedonian, currently learning German as my fifth language.
+
+I enjoy taking things apart, understanding how they work, rebuilding them, and exploring what’s possible when curiosity meets engineering.
 
 
 ## 🌐 Socials:
